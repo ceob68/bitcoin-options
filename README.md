@@ -1,23 +1,24 @@
-# Bitcoin Yield Bonds
+# Bitcoin Options Protocol
 
-**Decentralized Fixed Income Protocol on Bitcoin L1 — Powered by OP_NET**
+**The First Trustless Options Marketplace on Bitcoin L1 — Powered by OP_NET**
 
-> "Earn predictable yields on Bitcoin. DeFi fixed income, for the first time on L1."
+> "Write calls, buy puts, exercise on-chain. No counterparty risk."
 
-## What is Bitcoin Yield Bonds?
+## What is Bitcoin Options?
 
-The first overcollateralized bond marketplace on Bitcoin L1. Issuers lock 150% collateral to raise capital. Investors earn fixed yields. All transparent, all on-chain.
+The first decentralized options protocol on Bitcoin L1. Writers lock collateral and sell options. Buyers pay premium and receive the right to exercise. Settlement is automatic, trustless, on-chain.
 
 ## Features
 
-- Create bonds with custom APY and duration
-- Buy bond positions and earn yield block by block
-- Claim yield anytime — no lockups
-- 150% overcollateralization protects investors
-- 0.5% protocol fee on yield claimed
+- Write CALL and PUT options with custom strike and premium
+- Buy options and exercise when profitable
+- Auto-expiry returns collateral to writer
+- 0.3% protocol fee on exercise
+- Payoff diagram for writers
+- Real-time BTC price feed
 
-## Built for Vibecoding Week 3 — The Advance
+## Built for Vibecoding Week 2 — The DeFi Signal
 
-**Live**: bitcoin-yield-bonds.vercel.app
-**Contract**: opt1sqrju7hddyf79e52nagx894yu93qfz4v30g4lde3y
+**Live**: bitcoin-options.vercel.app
+**Contract**: opt1sqr7rx5ywtq3wc6k6swshjks4vcv2yfeq6uay3cgq
 **Network**: Bitcoin L1 Testnet via OP_NET
