@@ -29,6 +29,9 @@
             "outFile": "build/Resolver.wasm",
             "use": ["abort=src/btc-resolver/index/abort"]
         },
+        "options": {
+            "outFile": "build/BitcoinOptions.wasm"
+        },
         "bonds": {
             "outFile": "build/BitcoinYieldBonds.wasm"
         },
